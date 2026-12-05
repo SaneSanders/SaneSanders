@@ -2,7 +2,7 @@
 
 ### sanders
 
-I build websites, bots and small tools with a crew of AI agents, and fix bugs in open source along the way.
+I build websites, bots and small tools with a crew of AI agents, and help build the open-source tools I like.
 
 #### open source
 
