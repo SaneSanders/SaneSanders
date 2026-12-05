@@ -1,0 +1,18 @@
+<img src="assets/banner.jpg" alt="A ginger cat lying on an alpine meadow with its eyes closed, snowy mountains in the mist behind it" width="100%">
+
+### sanders
+
+I build websites, bots and small tools with a crew of AI agents, and fix bugs in open source along the way.
+
+#### open source
+
+- [**howdeploy/CanvasTTY**](https://github.com/howdeploy/CanvasTTY) [![stars](https://img.shields.io/github/stars/howdeploy/CanvasTTY?style=flat&label=%E2%98%85&labelColor=555&color=555)](https://github.com/howdeploy/CanvasTTY/stargazers) — canvas materials, remarks and handoff to agent sessions · [6 merged PRs](https://github.com/howdeploy/CanvasTTY/pulls?q=is%3Apr+author%3ASaneSanders+is%3Amerged)
+
+#### stuff i build with
+
+```text
+claude code · codex · cursor
+grok · glm · gemini
+typescript · node · bun · astro
+websites · bots · exchange apis
+```
