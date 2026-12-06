@@ -6,7 +6,7 @@ I build websites, bots and small tools with a crew of AI agents, and help build 
 
 #### open source
 
-- [**howdeploy/CanvasTTY**](https://github.com/howdeploy/CanvasTTY) [![stars](https://img.shields.io/github/stars/howdeploy/CanvasTTY?style=flat&label=%E2%98%85&labelColor=555&color=555)](https://github.com/howdeploy/CanvasTTY/stargazers) — canvas materials, remarks and handoff to agent sessions · [7 merged PRs](https://github.com/howdeploy/CanvasTTY/pulls?q=is%3Apr+author%3ASaneSanders+is%3Amerged)
+- [**howdeploy/CanvasTTY**](https://github.com/howdeploy/CanvasTTY) [![stars](https://img.shields.io/github/stars/howdeploy/CanvasTTY?style=flat&label=%E2%98%85&labelColor=555&color=555)](https://github.com/howdeploy/CanvasTTY/stargazers) — canvas materials, remarks and handoff to agent sessions · [8 merged PRs](https://github.com/howdeploy/CanvasTTY/pulls?q=is%3Apr+author%3ASaneSanders+is%3Amerged)
 - [**Hexagon/croner**](https://github.com/Hexagon/croner) [![stars](https://img.shields.io/github/stars/Hexagon/croner?style=flat&label=%E2%98%85&labelColor=555&color=555)](https://github.com/Hexagon/croner/stargazers) — cron scheduler for Node, Deno and Bun: lowercase `z` read as UTC · [1 merged PR](https://github.com/Hexagon/croner/pulls?q=is%3Apr+author%3ASaneSanders+is%3Amerged)
 
 #### stuff i build with
